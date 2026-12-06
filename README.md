@@ -25,6 +25,8 @@ Run `./install.sh` on your machine (needs git, Node.js 18+, and [uv](https://doc
 | 19 | [Aider](https://github.com/Aider-AI/aider) | `uv tool install aider-chat` | `aider` |
 | 20 | [OpenHands (formerly OpenDevin)](https://github.com/All-Hands-AI/OpenHands) | cloned; normally run via Docker (see its README) | – |
 | 21 | [Artemis](https://github.com/google/artemis) | cloned → `uv sync` + `uv tool install -e .`; MCP added to Claude Code with `artemis mcp --install claude`. Needs `adb` + an Android phone (USB debugging) or emulator | `artemis` |
+| 22 | [AEO resources](https://github.com/wespreadjam/aeo-resources) | cloned (AEO / GEO reading list) | – |
+| 23 | [OpenAEO](https://github.com/wespreadjam/openaeo) | cloned + Claude Code plugin `openaeo@jam` (AEO / GEO audit skill) | `/openaeo:openaeo` in Claude Code |
 
 ## Adding the MCP servers to Claude Code
 

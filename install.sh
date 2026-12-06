@@ -38,6 +38,8 @@ REPOS=(
   samanhappy/mcphub
   All-Hands-AI/OpenHands
   google/artemis
+  wespreadjam/aeo-resources
+  wespreadjam/openaeo
 )
 for r in "${REPOS[@]}"; do
   name="${r#*/}"
@@ -55,6 +57,14 @@ if [ -d "$DEST/artemis" ]; then
   popd >/dev/null
 fi
 command -v adb >/dev/null || echo "NOTE: install adb (Android platform-tools) for Artemis"
+
+step "OpenAEO skill (AEO / GEO audit plugin for Claude Code)"
+if command -v claude >/dev/null; then
+  try claude plugin marketplace add wespreadjam/openaeo
+  try claude plugin install openaeo@jam
+else
+  echo "NOTE: claude CLI not found; skipped the OpenAEO plugin"
+fi
 
 echo
 if [ ${#FAILED[@]} -eq 0 ]; then echo "All steps succeeded."; else
