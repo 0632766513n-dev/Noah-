@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>CyberCobber app</title>
+<meta name="theme-color" content="#0c1b2e">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="CyberCobber">
+<link rel="icon" href="/icons/logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="#/"><img src="/icons/logo.svg" alt=""><span>Cyber<b>Cobber</b></span></a>
+    <nav class="head-links" id="headLinks"></nav>
+  </div>
+</header>
+
+<main class="app-shell" id="view" aria-live="polite"><p class="muted">Loading…</p></main>
+
+<nav class="tabbar" aria-label="App sections">
+  <a href="#/" data-tab="home"><span class="ico" aria-hidden="true">🛡️</span>Home</a>
+  <a href="#/checkup" data-tab="checkup"><span class="ico" aria-hidden="true">✅</span>Check-up</a>
+  <a href="#/tools" data-tab="tools"><span class="ico" aria-hidden="true">🔍</span>Tools</a>
+  <a href="#/course" data-tab="course"><span class="ico" aria-hidden="true">🎓</span>Course</a>
+  <a href="#/sos" data-tab="sos"><span class="ico" aria-hidden="true">🚨</span>Help now</a>
+</nav>
+<noscript><p class="wrap">CyberCobber needs JavaScript switched on to run the check-up and tools.</p></noscript>
+<script src="/app.js"></script>
+</body>
+</html>

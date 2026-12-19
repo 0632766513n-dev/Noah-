@@ -1,0 +1,253 @@
+{
+ "title": "The CyberCobber Lockdown",
+ "modules": [
+  {
+   "n": 1,
+   "title": "The 60-Minute Lockdown",
+   "summary": "Four quick wins recommended by the ACSC — updates, multi-factor authentication, passphrases and backups — that close the doors most criminals use.",
+   "lessons": [
+    {
+     "n": 1,
+     "id": "m1-l1",
+     "title": "Start Here: Four Habits and Your First 15-Minute Win",
+     "minutes": 8
+    },
+    {
+     "n": 2,
+     "id": "m1-l2",
+     "title": "Turn On Multi-Factor Authentication Where It Counts",
+     "minutes": 8
+    },
+    {
+     "n": 3,
+     "id": "m1-l3",
+     "title": "Passphrases: Stronger Passwords You Can Actually Remember",
+     "minutes": 7
+    },
+    {
+     "n": 4,
+     "id": "m1-l4",
+     "title": "Back Up What You Can't Replace",
+     "minutes": 7
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Passwords, Passkeys & Password Managers",
+   "summary": "Stop reusing passwords for good with a password manager, passkeys and reliable account recovery.",
+   "lessons": [
+    {
+     "n": 1,
+     "id": "m2-l1",
+     "title": "Why Reusing Passwords Is the Real Danger",
+     "minutes": 7
+    },
+    {
+     "n": 2,
+     "id": "m2-l2",
+     "title": "Setting Up a Password Manager",
+     "minutes": 8
+    },
+    {
+     "n": 3,
+     "id": "m2-l3",
+     "title": "Passkeys: Signing In Without a Password",
+     "minutes": 7
+    },
+    {
+     "n": 4,
+     "id": "m2-l4",
+     "title": "Authenticator Apps, Backup Codes and Recovery Details",
+     "minutes": 8
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "Spotting Scams",
+   "summary": "Learn the parts every scam is built from so you can recognise fake texts, emails, calls, 'Hi Mum' messages and AI deepfakes.",
+   "lessons": [
+    {
+     "n": 1,
+     "id": "m3-l1",
+     "title": "The Anatomy of a Scam: Stop, Check, Protect",
+     "minutes": 7
+    },
+    {
+     "n": 2,
+     "id": "m3-l2",
+     "title": "Scam Texts and Emails: Deliveries, Tolls, myGov, the ATO and Your Bank",
+     "minutes": 8
+    },
+    {
+     "n": 3,
+     "id": "m3-l3",
+     "title": "Scam Calls, Remote Access and the 'Safe Account' Trick",
+     "minutes": 8
+    },
+    {
+     "n": 4,
+     "id": "m3-l4",
+     "title": "'Hi Mum', AI Voice Cloning and Deepfakes",
+     "minutes": 7
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "Protecting Your Money",
+   "summary": "Lock down your banking, cards and super, and steer clear of PayID, marketplace, investment, crypto and romance scams.",
+   "lessons": [
+    {
+     "n": 1,
+     "id": "m4-l1",
+     "title": "Locking Down Your Everyday Banking and Cards",
+     "minutes": 8
+    },
+    {
+     "n": 2,
+     "id": "m4-l2",
+     "title": "PayID and Marketplace Scams: Buying and Selling Safely",
+     "minutes": 8
+    },
+    {
+     "n": 3,
+     "id": "m4-l3",
+     "title": "Investment and Crypto Scams, and Protecting Your Super",
+     "minutes": 9
+    },
+    {
+     "n": 4,
+     "id": "m4-l4",
+     "title": "Romance Scams and Requests for Money",
+     "minutes": 7
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "title": "Securing Your Devices",
+   "summary": "Tune up your iPhone or Android phone, your Windows PC or Mac, and your home Wi-Fi and smart devices.",
+   "lessons": [
+    {
+     "n": 1,
+     "id": "m5-l1",
+     "title": "Securing Your iPhone",
+     "minutes": 8
+    },
+    {
+     "n": 2,
+     "id": "m5-l2",
+     "title": "Securing Your Android Phone",
+     "minutes": 8
+    },
+    {
+     "n": 3,
+     "id": "m5-l3",
+     "title": "Securing Your Windows PC or Mac",
+     "minutes": 9
+    },
+    {
+     "n": 4,
+     "id": "m5-l4",
+     "title": "Home Wi-Fi, Routers and Smart Devices",
+     "minutes": 8
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "title": "Your Identity & Privacy",
+   "summary": "Respond to data breaches, use credit reports and bans, and secure myGov, myID, your mobile number and your social media.",
+   "lessons": [
+    {
+     "n": 1,
+     "id": "m6-l1",
+     "title": "Data Breaches: What To Do When Your Details Leak",
+     "minutes": 7
+    },
+    {
+     "n": 2,
+     "id": "m6-l2",
+     "title": "Credit Reports and Credit Bans",
+     "minutes": 7
+    },
+    {
+     "n": 3,
+     "id": "m6-l3",
+     "title": "Securing myGov, myID and Your Mobile Number",
+     "minutes": 8
+    },
+    {
+     "n": 4,
+     "id": "m6-l4",
+     "title": "Social Media Privacy: Sharing Less With Strangers",
+     "minutes": 7
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "title": "Protecting Your Family",
+   "summary": "Keep kids, teens and older relatives safe with the right settings, conversations, a family safe word and tidy shared devices.",
+   "lessons": [
+    {
+     "n": 1,
+     "id": "m7-l1",
+     "title": "Younger Kids: Safe Foundations",
+     "minutes": 7
+    },
+    {
+     "n": 2,
+     "id": "m7-l2",
+     "title": "Teens: Privacy, Pressure and Sextortion",
+     "minutes": 8
+    },
+    {
+     "n": 3,
+     "id": "m7-l3",
+     "title": "Helping Older Parents and Relatives",
+     "minutes": 8
+    },
+    {
+     "n": 4,
+     "id": "m7-l4",
+     "title": "Family Safe Words and Shared Devices",
+     "minutes": 7
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "title": "If The Worst Happens",
+   "summary": "Step-by-step plans for a scam, a hacked account, a lost phone or identity theft, plus a 15-minute monthly check-up.",
+   "lessons": [
+    {
+     "n": 1,
+     "id": "m8-l1",
+     "title": "If You've Been Scammed: The First Hour",
+     "minutes": 7
+    },
+    {
+     "n": 2,
+     "id": "m8-l2",
+     "title": "If an Account Has Been Hacked",
+     "minutes": 7
+    },
+    {
+     "n": 3,
+     "id": "m8-l3",
+     "title": "Lost or Stolen Phone, and Identity Theft",
+     "minutes": 8
+    },
+    {
+     "n": 4,
+     "id": "m8-l4",
+     "title": "The 15-Minute Monthly Check-Up",
+     "minutes": 6
+    }
+   ]
+  }
+ ]
+}

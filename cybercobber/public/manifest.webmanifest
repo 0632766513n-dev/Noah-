@@ -1,0 +1,16 @@
+{
+  "name": "CyberCobber",
+  "short_name": "CyberCobber",
+  "description": "Your mate in cyber safety: check-ups, scam checker and step-by-step protection for Australians.",
+  "start_url": "/app",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0c1b2e",
+  "theme_color": "#0c1b2e",
+  "lang": "en-AU",
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
